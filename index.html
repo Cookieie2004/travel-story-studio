@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>游镜 Studio · 文旅分镜工作台</title>
+<link rel="stylesheet" href="/style.css">
+<script defer src="/vendor/lucide.min.js"></script>
+<script defer src="/app.js"></script>
+</head>
+<body>
+<header class="top">
+  <div class="brand"><span class="brand-mark"><i data-lucide="clapperboard"></i></span><strong>游镜 <span>Studio</span></strong></div>
+  <div class="top-actions">
+    <button id="import" title="导入分镜 JSON"><i data-lucide="folder-open"></i><span>导入</span></button>
+    <button id="new-project"><i data-lucide="plus"></i><span>新建分镜</span></button>
+    <button id="export" class="primary"><i data-lucide="download"></i><span>导出交付包</span></button>
+    <input id="file" type="file" accept=".json,application/json" hidden>
+  </div>
+</header>
+<main>
+  <section class="project-heading">
+    <div><div class="eyebrow">文旅分镜工作台</div><h1 id="project-title">正在加载</h1><div id="project-meta" class="meta"></div></div>
+    <div class="statuses"><label for="versions"><i data-lucide="history"></i><span>版本</span></label><select id="versions" aria-label="切换分镜版本"></select><span id="mode"></span></div>
+  </section>
+  <div class="workspace">
+    <section class="stage" aria-label="分镜预览">
+      <div class="panel-top"><h2><i data-lucide="monitor-play"></i> 分镜预览</h2><span id="preview-state"></span></div>
+      <div class="screen">
+        <img id="preview-image" alt="">
+        <div id="preview-placeholder" hidden><i data-lucide="image"></i>暂无预览素材</div>
+        <span id="preview-label"></span><span id="preview-caption"></span>
+      </div>
+      <div class="transport">
+        <button id="previous" class="icon" aria-label="上一镜" title="上一镜"><i data-lucide="skip-back"></i></button>
+        <button id="play" class="icon play" aria-label="播放分镜" title="播放分镜"><i data-lucide="play"></i></button>
+        <button id="next" class="icon" aria-label="下一镜" title="下一镜"><i data-lucide="skip-forward"></i></button>
+        <div class="progress" role="presentation"><span id="progress"></span></div><span id="time"></span>
+      </div>
+    </section>
+    <aside class="inspector" aria-label="镜头编辑">
+      <div class="panel-top"><h2><i data-lucide="sliders-horizontal"></i> 镜头检查器</h2><span id="picked"></span></div>
+      <div id="fields"></div>
+      <div class="agent">
+        <h2><i data-lucide="sparkles"></i> Agent 修改</h2>
+        <form id="request-form"><label class="sr-only" for="request">修改要求</label><textarea id="request" maxlength="1000" rows="2" placeholder="第三镜保留画面，只把推进速度放慢一点。"></textarea><button type="submit" class="primary" id="propose"><i data-lucide="arrow-up-right"></i> 预览修改</button></form>
+        <div id="diff" hidden></div>
+        <div id="render-actions" hidden><button id="render"><i data-lucide="wand-sparkles"></i> 提交当前镜头到 ComfyUI</button><div id="render-output"></div></div>
+      </div>
+    </aside>
+  </div>
+  <section class="timeline" aria-label="镜头序列">
+    <div class="panel-top"><h2><i data-lucide="film"></i> 镜头序列</h2><span id="timeline-count"></span></div>
+    <div id="shots"></div>
+  </section>
+  <p role="status" id="notice" hidden></p>
+</main>
+<dialog id="project-dialog">
+  <form id="brief-form">
+    <h2>从需求生成分镜</h2>
+    <label for="brief">创作需求</label>
+    <textarea id="brief" rows="5" maxlength="3000" required placeholder="写明目的地、受众、时长、画幅和已确认素材。"></textarea>
+    <div class="dialog-actions"><button type="button" id="cancel-brief">取消</button><button type="submit" class="primary">生成分镜</button></div>
+  </form>
+</dialog>
+</body>
+</html>

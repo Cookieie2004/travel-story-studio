@@ -1,0 +1,69 @@
+{
+  "project": "水乡周末慢游",
+  "audience": "周末短途游客",
+  "channel": "文旅短视频",
+  "format": "9:16",
+  "total_seconds": 16,
+  "revision": 1,
+  "shots": [
+    {
+      "id": "S01",
+      "subject": "河道与石桥",
+      "purpose": "用河道全景交代水乡空间",
+      "visual": "河岸远景，水面延至桥洞，保留屋檐轮廓",
+      "motion": "固定机位，让水面的波纹自然变化",
+      "caption": "从一条水巷开始",
+      "preview": "bridge",
+      "locked_fields": [
+        "*"
+      ],
+      "seconds": 4,
+      "style": "自然光，低饱和青灰，写实",
+      "reference": "Wikimedia Commons 参考照片，出处见项目说明"
+    },
+    {
+      "id": "S02",
+      "subject": "临水老屋",
+      "purpose": "用临水建筑承接水乡日常",
+      "visual": "侧面中景，保留木窗与石岸，建筑在画面右侧",
+      "motion": "沿河岸平稳横移，保持水平构图",
+      "caption": "沿着河岸慢慢走",
+      "preview": "lane",
+      "locked_fields": [],
+      "seconds": 4,
+      "style": "自然光，低饱和青灰，写实",
+      "reference": "Wikimedia Commons 参考照片，出处见项目说明"
+    },
+    {
+      "id": "S03",
+      "subject": "白墙瓦屋",
+      "purpose": "带观众进入靠近建筑的河道视角",
+      "visual": "平视中景，白墙、瓦屋与水岸构成纵深",
+      "motion": "平视向前推进，四秒内从河道入口推至前方白墙附近",
+      "caption": "转角，是白墙与水光",
+      "preview": "river",
+      "locked_fields": [
+        "subject",
+        "visual",
+        "style",
+        "reference"
+      ],
+      "seconds": 4,
+      "style": "自然光，低饱和青灰，写实",
+      "reference": "Wikimedia Commons 参考照片，出处见项目说明"
+    },
+    {
+      "id": "S04",
+      "subject": "河湾倒影",
+      "purpose": "回到开阔水面，留出主题文字位置",
+      "visual": "竖屏远景，水面宽阔，上方留出字幕空间",
+      "motion": "固定机位，保留水面和屋檐位置",
+      "caption": "把周末留给水乡",
+      "preview": "bridge",
+      "locked_fields": [],
+      "seconds": 4,
+      "style": "自然光，低饱和青灰，写实",
+      "reference": "Wikimedia Commons 参考照片，出处见项目说明"
+    }
+  ]
+}
